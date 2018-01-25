@@ -1,1 +1,1 @@
-Welcome to the application wiki! We'll use the wiki to store useful notes, and ideas.
+Please use this wiki to add your thoughts, ideas, and notes that don't immediately translate into actions for design or development.
