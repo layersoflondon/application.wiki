@@ -5,4 +5,4 @@ Add your useful websites here with a description of why it's useful and relevant
 - [Victoria County History](https://www.victoriacountyhistory.ac.uk/explore/) Another IHR and HLF funded project worked on by Matt B. Relevant for the use of taxonomies which we'll use to develop the LOL search.
 - [National Library of Scotland Map Images](http://maps.nls.uk/geo/explore/) A reference point for the project from the very early days. This website now has a very slick 'aperture' style 'spy' view similar to The London Time Machine website above.
 - [LSE Booth Map website](https://booth.lse.ac.uk) LSE's Charles Booth's London website
-- [Storyvault](http://www.storyvault.com/) Ability to record straight into the application/website – about family history.
+- [Storyvault](http://www.storyvault.com/) Ability to record straight into the application/website – about family history. (Note: it uses Flash – it will die a slow death!)
