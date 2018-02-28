@@ -3,7 +3,7 @@
 - **PLACE** is a known location on the base Google Map and/or a location the user adds content to on the map
 - A **RECORD** is one instance of content added by a user
 - A **LAYER** is an image overlaid onto the base map
-– A **COLLECTION** is a themed group of records
+- A **COLLECTION** is a themed group of records
 - A **TEAM** is a group of users who are associated together (likely working on the same collection(s)
 
 # Lo-fi paper prototype notes
