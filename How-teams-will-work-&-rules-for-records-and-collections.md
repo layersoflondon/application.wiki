@@ -1,3 +1,15 @@
+# Teams
+- Any user can create a team
+- A user can request to join any team
+- Requests and invitations are handled in emails
+- A team can only be deleted by the owner
+- A user can leave a team at any time
+- The team owner can invite new members (by entering an email address)
+- A team owner can remove members from a team
+- A team can own a collection
+- All team members can edit any of the team's collections –  add pins; remove pins, but can not edit records unless the record(s) have been explicitly set by the creator to be editable by a team
+- When a user creates a record they can assign editor rights to a team (see above)
+
 # Records
 By default, records can only be edited by the creator.
 The creator can allow members of a particular team that they are in to edit the record also. They would set this when creating or editing a record.
