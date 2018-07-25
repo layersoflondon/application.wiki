@@ -6,8 +6,8 @@
 - A user can leave a team at any time
 - The team owner can invite new members (by entering an email address)
 - A team owner can remove members from a team
-- A team can own a collection
-- All team members can edit any of the team's collections –  add pins; remove pins, but can not edit records unless the record(s) have been explicitly set by the creator to be editable by a team
+- A team can have collection's assigned to it
+- All team members can edit any of the team's assigned collections –  add pins; remove pins, but can not edit records unless the record(s) have been explicitly set by the creator to be editable by a team
 - When a user creates a record they can assign editor rights to a team (see above)
 
 # Records
