@@ -6,6 +6,9 @@ If an issue is an open-ended suggestion without a specific output, it will be cl
 
 Bugs will be treated in the same way as new feature requests but if they're important, will be scheduled in the next sprint.
 
+## Who issues are assigned to
+At the beginning of a sprint we'll decide who is best to be assigned to an issue - it'll probably include @selrashidi for visibility.
+
 ## SLA and hosting issues
 
 SLA issues should come to the Error help email address (this is for things which are immediately critical - e.g. something is broken and people can't use the site)
