@@ -13,16 +13,16 @@ In the absence of any concrete list of a set of taxonomies, here'a a proposed li
 - Transport
 - War & conflict
 
-Notes from London Fire Brigade/LMA Themes relating to a possible LOL taxonomy:
-- Housing London
-- Healing London/Welfare for London
-- Educating London
-- Transporting London
-- Protecting and rescuing London
-- Feeding London
-- Public buildings and social/religious institutions
-- Entertaining London
-- Commercial London
-- Open spaces
-- Controlling London
-- London communities/diaspora
+Notes from London Fire Brigade/LMA Themes relating to a possible LOL taxonomy (my suggestions in brackets):
+- Housing London [Housing]
+- Healing London/Welfare for London [Health & Welfare]
+- Educating London [Education]
+- Transporting London [Transport]
+- Protecting and rescuing London [???]
+- Feeding London [???]
+- Public buildings and social/religious institutions [Public, social & religious institutions]
+- Entertaining London [Entertainment]
+- Commercial London [Commercial]
+- Open spaces 
+- Controlling London [???]
+- London communities/diaspora [Communities]
