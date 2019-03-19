@@ -1,3 +1,11 @@
+## General rationale for how categories will work in the interface (19/03/19)
+
+We want to use the word Category, not Tag.
+ 
+The way we see it working is that users can select as many Categories as they want, and in whatever combination – they could just select one or two top level Categories, or go further and add some second-level Categories too. So the selection tool on the Record form needs to allow them to do that. They should be able to delete Categories from their records too.
+ 
+The idea then would be for users to be able to add categories to their Searches, along with date ranges. Given that 5,000 records don’t have categories, and that users might choose not to add any (unless we make that compulsory?), we might need to give the option to only return records that have been categorised, or to include records that have been categorised.
+
 ## Key principles (from Matthew's email, 01/03/19)
 
 1. It is not an index, or rather it is designed as a set of themes/subjects to connect content – so more of a subject ‘index’ if anything
