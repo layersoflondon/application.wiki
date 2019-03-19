@@ -1,4 +1,4 @@
-## General rationale for how categories will work in the interface (19/03/19)
+## General rationale for how categories will work in the interface (19/03/19)
 
 We want to use the word Category, not Tag.
  
